@@ -1,0 +1,293 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage{xparse}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames, dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks = false,
+            linkcolor = red,
+            urlcolor  = blue,
+            citecolor = blue,
+            anchorcolor = blue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% \usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\hypersetup{pdfborder = 0 0 0}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape RITUPARNA WARWATKAR} \\ \vspace{8pt}
+    \small
+     % \raisebox{-0.1\height} \\
+    \href{https://rituparnawarwatkar.com}{\faGlobe\ Portfolio} ~
+    \href{tel: +917798516764}{\faPhone\ +91 77985 16764} ~
+    \href{mailto:rwarwatkar@gmail.com}{\faEnvelope\ rwarwatkar@gmail.com} ~ \\
+    \href{https://www.linkedin.com/in/rituparna-warwatkar/}{\faLinkedin\ rituparna-warwatkar}  ~
+    \href{https://github.com/rituparna-ui}{\faGithub\ rituparna-ui} ~
+    \href{https://stackoverflow.com/users/14027764/rituparna-warwatkar}{\faStackOverflow\ rituparna-warwatkar} ~
+    \vspace{-8pt}
+\end{center}
+
+
+% -----------Summary-----------
+% \section{Objective}
+%   \small{Enter your objective here}
+% \vspace{-12pt}
+% adjust vscape based on the space you want to leave between each section.
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Information Technology, Guwahati}{Dec 2020 -- May 2024}
+      {Bachelor of Technology, Computer Science and Engineering }{CGPA: 8.21}
+      {}{}
+      %leave a line after this
+      
+      % \small{\textbf{Coursework: Course-1, Course-2, Course-3, Course-4}}
+  \resumeSubHeadingListEnd
+\vspace{-18pt}
+
+%-----------Technical Skilss-----------
+\vspace{-12pt}
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.1in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript/TypeScript, Dart, Java, Python, C} \\
+     \textbf{Database}{: MongoDB, Redis, SQL, Firebase, Pinecone} \\
+     \textbf{Technologies}{: NodeJS, Angular, Docker, React, Flutter} \\
+     \textbf{Other}{: AWS, Git, Shell Scripting}\\
+     
+    }}
+ \end{itemize}
+ \vspace{-20pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Okinawa Institute of Science \& Technology - Veritus.ai }{Jun 2024 -- Present}
+      {OIST Innovation Accelerator Fellow - Software Development Engineer}{Okinawa, Japan}
+      {Node.js | MongoDB | Redis | React | AWS | Next.js | OpenAI | Gemini | Pinecone}{}
+      \resumeItemListStart
+        \resumeItem {Implemented a comprehensive authentication system, including user signup, waitlist management, login, \textbf{OAuth social login}, email verification, and password management.}
+        \resumeItem {Developed and integrated a robust \textbf{payment processing} and credit control system using \textbf{Stripe}.}
+        \resumeItem{Developed a fully-featured full-stack \textbf{admin panel} for managing users and platform content, including features such as waitlist management, user transactions, and user feedback.}
+        \resumeItem{Developed a \textbf{feature flag} system to enable or disable features without modifying source code or redeploying, allowing for \textbf{controlled feature rollouts} and \textbf{targeted user testing}.}
+        \resumeItem{Implemented context caching to optimize AI workflows, \textbf{reducing LLM costs} by up to \textbf{65\%} by reusing cached tokens instead of passing the same input repeatedly.}
+    \resumeItemListEnd
+
+    
+    \resumeSubheading
+      {FIITJEE, Edfora }{Dec 2023 -- April 2024}
+      {Software Developer Intern}{Delhi, India}
+      {Node.js | MongoDB | Redis | Angular | React | Swagger}{}
+    \resumeItemListStart
+        % \resumeItem {Developed and integrated APIs for a custom calendar system used by FIITJEE.}
+        % \resumeItem {Created swagger API documentation to streamline communication between development teams.}
+        % \resumeItem {Developed APIs for the "Glorifire Quotient", a \textbf{performance metric} assessing teachers based on factors such as student count, class frequency, and student outcomes.}
+        \resumeItem {Developed a full-stack \textbf{dynamic form builder} and response system, enabling institute admins to create and assign custom forms to students, enhancing platform engagement and \textbf{eliminating reliance} on third-party services like Google Forms.}
+        \resumeItem {Implemented \textbf{device registration and management} for user authentication on the Glorifire Jr. platform, utilizing \textbf{fingerprint.js} for the web and \textbf{device IDs} for mobile app.}tm
+        \resumeItem {Developed a full-stack "Question Contribution" module, enabling students to contribute \textbf{various question types}, including multiple choice, numerical, and matrix match, to the question bank.}
+        \resumeItem {Enhanced student engagement by up to \textbf{50\%} through push notifications, emails, and in-app notifications.}
+    \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Google DSC - IIIT Guwahati }{Aug 2021 -- Aug 2024}
+    %   {Google DSC Lead}{}
+    %   \resumeItemListStart
+    %     \resumeItem {Conducted two month-long offline backend development bootcamps.}
+    %     \resumeItem {Providing guidance to interested club members and clearing doubts regarding modern developemnt technologies.}
+    %     \resumeItem {Conducted several coding sessions on various modern technologies like NodeJS, Flutter, Angular and Linux} 
+    % \resumeItemListEnd
+      
+    \resumeSubHeadingListEnd
+\vspace{-16pt}
+% adjust vscape based on the space you want to leave between each section.
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-6pt}
+    \resumeSubHeadingListStart
+    % \resumeProjectHeading
+    %       {\textbf{Node Commerce } $|$ \emph{\href{https://github.com/rituparna-ui/node-com}{\faGithub\ }}}{}
+    %       \resumeItemListStart
+    %         \resumeItem{ An E-commerce web application built using NodeJS and MongoDB}
+    %         \resumeItem{ Admin panel for managing products, orders and users}
+    %         \resumeItem{ Payment integration using Stripe payment processing platform.}
+    %       \resumeItemListEnd
+    %       \vspace{-14pt}
+    \resumeProjectHeading
+          {\textbf{HealthCare Portal } $|$ \emph{\href{https://github.com/rituparna-ui/health-care-portal}{\faGithub}}
+            $|$
+            \href{https://youtu.be/u4v8C43VuFw}{\faYoutube}
+          } 
+          {}
+          \resumeItemListStart
+            \resumeItem{Best HealthCare Solution, HackVerse NIT Surathkal}
+            \resumeItem{ One-Stop Platform for providing better healthcare in a hassle free manner and eliminating stigmas associated with conventional treatment using Machine Learning}
+            \resumeItem{ Tech Stack:- NodeJS, FastAPI, MongoDB, React, Scikit-learn.}
+          \resumeItemListEnd
+          \vspace{-14pt}
+    \resumeProjectHeading
+          {\textbf{multer-firebase-sharp } $|$ \emph{\href{https://www.npmjs.com/package/multer-firebase-sharp}{npm \faExternalLink}}}{}
+          \resumeItemListStart
+            \resumeItem{ Integrated a complete sharp based image processing pipeline in an existing multer based firebase storage engine}
+            \resumeItem{  Processes images in-memory and then uploads to Firebase Storage eliminating the need of file system write operations}
+          \resumeItemListEnd
+          \vspace{-14pt}
+    \resumeProjectHeading
+          {\textbf{Eligram-X } $|$ \emph{ \href{https://github.com/rituparna-ui/eligram-x}{\faGithub}}}{}
+          \resumeItemListStart
+            \resumeItem{ A social media application focused on implementing user authentication, authorization and integration with various platforms.}
+            \resumeItem{ Implemented 2FA using TOTP along with session management for users to check which devices their account is logged in.}
+            \resumeItem{Admin Panel for managing platform data which insludes users, posts, hate \& spam reports etc}
+            \resumeItem{OAuth integration with Discord for users and Telegram for site admins}
+            \resumeItem{Tech Stack: NodeJS, Angular, MongoDB, Redis, Firebase}
+          \resumeItemListEnd
+          \vspace{-14pt}
+    \resumeProjectHeading
+          {\textbf{Multi-tasking Kernel from scratch in $C$ (Ongoing) } $|$ \emph{ \href{https://github.com/rituparna-ui/kernel}{\faGithub}}}{}
+          \resumeItemListStart
+            \resumeItem{ A 32-bit multi-tasking kernel with FAT16 filesystem, leveraging Intel's memory protection mechanisms.}
+            \resumeItem{ Memory virtualization, virtual filesystem layer, FAT16 filesystem driver, task/process functionality, keyboard drivers, and memory management.}
+            \resumeItem{An ELF file loader along with a fully functioning 32-bit multi-tasking kernel with a working shell.}
+          \resumeItemListEnd
+          \vspace{-14pt}
+    % \resumeProjectHeading
+    %       {\textbf{Emulator 6502 (Ongoing) } $|$ \emph{ \href{https://github.com/rituparna-ui/emulator-6502}{\faGithub}}}{}
+    %       \resumeItemListStart
+    %         \resumeItem{The emulator accurately simulates the behavior and instruction set of the 6502 CPU, allowing for the execution of programs written for this specific architecture.}
+    %         \resumeItem{The project involves implementing the core functionalities of the CPU, including registers, memory management, and instruction decoding.}
+    %       \resumeItemListEnd
+    %       \vspace{-14pt}
+    \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+
+%------------Publications-----------
+% \section{Publication}
+% \vspace{-6pt}
+%     \resumeSubHeadingListStart
+%     \resumeProjectHeading
+%     {\textbf{The Title of your paper} $|$ \emph{\href{https://www.researchgate.net}{Publication link}}}{Month Year}
+%     \resumeItemListStart
+%             \resumeItem{Write about your paper.}
+%             \resumeItem{Write about your paper.}
+%           \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+% \vspace{-16pt}
+% adjust vscape based on the space you want to leave between each section.
+
+%-----------PROGRAMMING SKILLS-----------
+\vspace{4pt}
+\section{Certifications}
+\href{https://www.credential.net/549c9535-8fcc-478a-9c6a-357ab67e8447}{\textbf{Google Cloud}{: Cloud Digital Leader \faExternalLink}} 
+% \\
+% \begin{itemize}
+%     \item Adept at articulating the value of Google Cloud products and their organizational benefits, skilled in aligning cloud solutions with diverse business use cases for enterprise growth. 
+% \end{itemize}
+
+
+\end{document}
