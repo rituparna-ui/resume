@@ -1,4 +1,4 @@
-\documentclass[a4paper,11pt]{article}
+ \documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage{xparse}
@@ -153,7 +153,7 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.1in, label={}]
     \small{\item{
-     \textbf{Languages}{: JavaScript/TypeScript, Dart, Java, Python, C} \\
+     \textbf{Languages}{: C, TypeScript, Dart, Java, Python} \\
      \textbf{Database}{: MongoDB, Redis, SQL, Firebase, Pinecone} \\
      \textbf{Technologies}{: NodeJS, Angular, Docker, React, Flutter} \\
      \textbf{Other}{: AWS, Git, Shell Scripting}\\
@@ -167,11 +167,14 @@
   \resumeSubHeadingListStart
   \resumeSubheading
       {Amazon Web Services - EC2}{Feb 2025 -- Present}
-      {Software Dev Engineer}{Berlin, Germany}
-      {}{}
-    % \resumeItemListStart
-    % \resumeItem {Implemented a comprehensive authentication system, including user signup, waitlist management, login, \textbf{OAuth social login}, email verification, and password management.}
-    % \resumeItemListEnd
+      {Software Dev Engineer (Embedded Systems)}{Berlin, Germany}
+      {Linux | KVM | EC2 Nitro | Virtualization}{}
+    \resumeItemListStart
+    \resumeItem {Drove end-to-end global \textbf{deployment} and rigorous testing for the \textbf{hypervisor} and critical Nitro components, ensuring stability and security across a variety of \href{https://aws.amazon.com/ec2/instance-types/p5}{\underline{Accelerated Computing platforms}}.}
+    \resumeItem{Conducted in-depth \textbf{benchmarking} and stress testing across accelerated platforms and debugging failures to guarantee peak performance and critical stability in production.}
+    \resumeItem{\textbf{Built} and \textbf{automated} various testing payloads including Deep Learning training, LLM inferencing workloads to validate system performance and stability for both GPUs and CPUs.}
+    \resumeItem{Managed critical production \textbf{alerts} during \textbf{on-call} rotation, quickly diagnosing and debugging failures to \textbf{minimize downtime} and prevent recurrence.}
+    \resumeItemListEnd
     \resumeSubheading
       {Veritus.ai }{May 2024 -- Sept 2024}
       {Software Development Engineer}{Kobe, Japan}
@@ -226,18 +229,18 @@
     %         \resumeItem{ Payment integration using Stripe payment processing platform.}
     %       \resumeItemListEnd
     %       \vspace{-14pt}
-    \resumeProjectHeading
-          {\textbf{HealthCare Portal } $|$ \emph{\href{https://github.com/rituparna-ui/health-care-portal}{\faGithub}}
-            $|$
-            \href{https://youtu.be/u4v8C43VuFw}{\faYoutube}
-          } 
-          {}
-          \resumeItemListStart
-            \resumeItem{Best HealthCare Solution, HackVerse NIT Surathkal}
-            \resumeItem{ One-Stop Platform for providing better healthcare in a hassle free manner and eliminating stigmas associated with conventional treatment using Machine Learning}
-            \resumeItem{ Tech Stack:- NodeJS, FastAPI, MongoDB, React, Scikit-learn.}
-          \resumeItemListEnd
-          \vspace{-14pt}
+    % \resumeProjectHeading
+    %       {\textbf{HealthCare Portal } $|$ \emph{\href{https://github.com/rituparna-ui/health-care-portal}{\faGithub}}
+    %         $|$
+    %         \href{https://youtu.be/u4v8C43VuFw}{\faYoutube}
+    %       } 
+    %       {}
+    %       \resumeItemListStart
+    %         \resumeItem{Best HealthCare Solution, HackVerse NIT Surathkal}
+    %         \resumeItem{ One-Stop Platform for providing better healthcare in a hassle free manner and eliminating stigmas associated with conventional treatment using Machine Learning}
+    %         \resumeItem{ Tech Stack:- NodeJS, FastAPI, MongoDB, React, Scikit-learn.}
+    %       \resumeItemListEnd
+    %       \vspace{-14pt}
     % \resumeProjectHeading
     %       {\textbf{multer-firebase-sharp } $|$ \emph{\href{https://www.npmjs.com/package/multer-firebase-sharp}{npm \faExternalLink}}}{}
     %       \resumeItemListStart
@@ -245,16 +248,16 @@
     %         \resumeItem{  Processes images in-memory and then uploads to Firebase Storage eliminating the need of file system write operations}
     %       \resumeItemListEnd
     %       \vspace{-14pt}
-    \resumeProjectHeading
-          {\textbf{Eligram-X } $|$ \emph{ \href{https://github.com/rituparna-ui/eligram-x}{\faGithub}}}{}
-          \resumeItemListStart
-            \resumeItem{ A social media application focused on implementing user authentication, authorization and integration with various platforms.}
-            \resumeItem{ Implemented 2FA using TOTP along with session management for users to check which devices their account is logged in.}
-            \resumeItem{Admin Panel for managing platform data which insludes users, posts, hate \& spam reports etc}
-            \resumeItem{OAuth integration with Discord for users and Telegram for site admins}
-            \resumeItem{Tech Stack: NodeJS, Angular, MongoDB, Redis, Firebase}
-          \resumeItemListEnd
-          \vspace{-14pt}
+    % \resumeProjectHeading
+    %       {\textbf{Eligram-X } $|$ \emph{ \href{https://github.com/rituparna-ui/eligram-x}{\faGithub}}}{}
+    %       \resumeItemListStart
+    %         \resumeItem{ A social media application focused on implementing user authentication, authorization and integration with various platforms.}
+    %         \resumeItem{ Implemented 2FA using TOTP along with session management for users to check which devices their account is logged in.}
+    %         \resumeItem{Admin Panel for managing platform data which insludes users, posts, hate \& spam reports etc}
+    %         \resumeItem{OAuth integration with Discord for users and Telegram for site admins}
+    %         \resumeItem{Tech Stack: NodeJS, Angular, MongoDB, Redis, Firebase}
+    %       \resumeItemListEnd
+    %       \vspace{-14pt}
     \resumeProjectHeading
           {\textbf{Multi-tasking Kernel from scratch in $C$ (Ongoing) } $|$ \emph{ \href{https://github.com/rituparna-ui/kernel}{\faGithub}}}{}
           \resumeItemListStart
@@ -289,9 +292,9 @@
 % adjust vscape based on the space you want to leave between each section.
 
 %-----------PROGRAMMING SKILLS-----------
-\vspace{4pt}
-\section{Certifications}
-\href{https://www.credential.net/549c9535-8fcc-478a-9c6a-357ab67e8447}{\textbf{Google Cloud}{: Cloud Digital Leader \faExternalLink}} 
+% \vspace{4pt}
+% \section{Certifications}
+% \href{https://www.credential.net/549c9535-8fcc-478a-9c6a-357ab67e8447}{\textbf{Google Cloud}{: Cloud Digital Leader \faExternalLink}} 
 % \\
 % \begin{itemize}
 %     \item Adept at articulating the value of Google Cloud products and their organizational benefits, skilled in aligning cloud solutions with diverse business use cases for enterprise growth. 
