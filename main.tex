@@ -1,4 +1,4 @@
- \documentclass[a4paper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage{xparse}
@@ -118,9 +118,9 @@
     {\Huge \scshape RITUPARNA WARWATKAR} \\ \vspace{8pt}
     \small
      % \raisebox{-0.1\height} \\
-    \href{https://rituparnawarwatkar.com}{\faGlobe\ Portfolio} ~
+    \href{https://rituu.com}{\faGlobe\ Portfolio} ~
     \href{tel: +917798516764}{\faPhone\ +91 77985 16764} ~
-    \href{mailto:rwarwatkar@gmail.com}{\faEnvelope\ rwarwatkar@gmail.com} ~ \\
+    \href{mailto:hello@rituu.com}{\faEnvelope\ hello@rituu.com} ~ \\
     \href{https://www.linkedin.com/in/rituparna-warwatkar/}{\faLinkedin\ rituparna-warwatkar}  ~
     \href{https://github.com/rituparna-ui}{\faGithub\ rituparna-ui} ~
     \href{https://stackoverflow.com/users/14027764/rituparna-warwatkar}{\faStackOverflow\ rituparna-warwatkar} ~
@@ -153,9 +153,9 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.1in, label={}]
     \small{\item{
-     \textbf{Languages}{: C, TypeScript, Dart, Java, Python} \\
+     \textbf{Languages}{: C, aarch64, TypeScript, Python, Dart, Java} \\
      \textbf{Database}{: MongoDB, Redis, SQL, Firebase, Pinecone} \\
-     \textbf{Technologies}{: NodeJS, Angular, Docker, React, Flutter} \\
+     \textbf{Technologies}{: Linux, KVM, Docker, ME(F/A/R/V)N Stack} \\
      \textbf{Other}{: AWS, Git, Shell Scripting}\\
      
     }}
@@ -170,9 +170,11 @@
       {Software Dev Engineer (Embedded Systems)}{Berlin, Germany}
       {Linux | KVM | EC2 Nitro | Virtualization}{}
     \resumeItemListStart
+    \resumeItem{Investigated \textbf{platform hardware failures} by analyzing large-scale logs and debugging, proposing remediation strategies that improved fleet health and \textbf{reduced} unsellable capacity by \textbf{\textasciitilde60\%}.}
+    \resumeItem{Contributed to \textbf{bring-up} and platform enablement of next-generation accelerated platforms \href{https://aws.amazon.com/ec2/instance-types/p6/}{\underline{\textbf{(P6 B200/B300)}}}, involving configuration of memory maps, PCIe ACS and enabling reliable \textbf{GPU passthrough} for customer workloads.}
     \resumeItem {Drove end-to-end global \textbf{deployment} and rigorous testing for the \textbf{hypervisor} and critical Nitro components, ensuring stability and security across a variety of \href{https://aws.amazon.com/ec2/instance-types/p5}{\underline{Accelerated Computing platforms}}.}
     \resumeItem{Conducted in-depth \textbf{benchmarking} and stress testing across accelerated platforms and debugging failures to guarantee peak performance and critical stability in production.}
-    \resumeItem{\textbf{Built} and \textbf{automated} various testing payloads including Deep Learning training, LLM inferencing workloads to validate system performance and stability for both GPUs and CPUs.}
+    \resumeItem{\textbf{Built} and \textbf{automated} various testing payloads including \textbf{GPU Fuzzing}, Deep Learning training, LLM inferencing and Graphics/rendering workloads to validate system performance and stability for both GPUs and CPUs.}
     \resumeItem{Managed critical production \textbf{alerts} during \textbf{on-call} rotation, quickly diagnosing and debugging failures to \textbf{minimize downtime} and prevent recurrence.}
     \resumeItemListEnd
     \resumeSubheading
@@ -259,11 +261,12 @@
     %       \resumeItemListEnd
     %       \vspace{-14pt}
     \resumeProjectHeading
-          {\textbf{Multi-tasking Kernel from scratch in $C$ (Ongoing) } $|$ \emph{ \href{https://github.com/rituparna-ui/kernel}{\faGithub}}}{}
+          {\textbf{Fermi OS (Ongoing) } $|$ \emph{ \href{https://github.com/rituparna-ui/fermi-os}{\faGithub}}}{}
           \resumeItemListStart
-            \resumeItem{ A 32-bit multi-tasking kernel with FAT16 filesystem, leveraging Intel's memory protection mechanisms.}
-            \resumeItem{ Memory virtualization, virtual filesystem layer, FAT16 filesystem driver, task/process functionality, keyboard drivers, and memory management.}
-            \resumeItem{An ELF file loader along with a fully functioning 32-bit multi-tasking kernel with a working shell.}
+            \resumeItem{A minimal \textbf{aarch64} kernel/operating system for the qemu arm virt board in $C$ and assembly.}
+            \resumeItem{ A 64-bit multi-tasking kernel with FAT16 filesystem, leveraging arm's memory protection mechanisms.}
+            \resumeItem{ Memory virtualization, virtual filesystem layer, FAT16 filesystem driver, task/process functionality, UART drivers, and memory management.}
+            \resumeItem{An ELF file loader along with a fully functioning 64-bit multi-tasking kernel with a working shell.}
           \resumeItemListEnd
           \vspace{-14pt}
     % \resumeProjectHeading
