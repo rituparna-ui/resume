@@ -167,11 +167,12 @@
   \resumeSubHeadingListStart
   \resumeSubheading
       {Amazon Web Services - EC2}{Feb 2025 -- Present}
-      {Software Dev Engineer (Embedded Systems)}{Berlin, Germany}
-      {Linux | KVM | EC2 Nitro | Virtualization}{}
+      {Kernel/Hypervisor Engineer}{Berlin, Germany}
+      {Linux | KVM | EC2 Nitro | Virtualization | PCIe}{}
     \resumeItemListStart
     \resumeItem{Investigated \textbf{platform hardware failures} by analyzing large-scale logs and debugging, proposing remediation strategies that improved fleet health and \textbf{reduced} unsellable capacity by \textbf{\textasciitilde60\%}.}
     \resumeItem{Contributed to \textbf{bring-up} and platform enablement of next-generation accelerated platforms \href{https://aws.amazon.com/ec2/instance-types/p6/}{\underline{\textbf{(P6 B200/B300)}}}, involving configuration of memory maps, PCIe ACS and enabling reliable \textbf{GPU passthrough} for customer workloads.}
+    \resumeItem{Implemented and enabled NVIDIA \textbf{GPUDirect RDMA} and \textbf{GPUDirect Storage} on P6 platforms, allowing direct data transfer between GPUs, NICs, and storage without CPU intervention.}
     \resumeItem {Drove end-to-end global \textbf{deployment} and rigorous testing for the \textbf{hypervisor} and critical Nitro components, ensuring stability and security across a variety of \href{https://aws.amazon.com/ec2/instance-types/p5}{\underline{Accelerated Computing platforms}}.}
     \resumeItem{Conducted in-depth \textbf{benchmarking} and stress testing across accelerated platforms and debugging failures to guarantee peak performance and critical stability in production.}
     \resumeItem{\textbf{Built} and \textbf{automated} various testing payloads including \textbf{GPU Fuzzing}, Deep Learning training, LLM inferencing and Graphics/rendering workloads to validate system performance and stability for both GPUs and CPUs.}
@@ -261,12 +262,14 @@
     %       \resumeItemListEnd
     %       \vspace{-14pt}
     \resumeProjectHeading
-          {\textbf{Fermi OS (Ongoing) } $|$ \emph{ \href{https://github.com/rituparna-ui/fermi-os}{\faGithub}}}{}
+          {\textbf{Fermi OS} $|$ \emph{ \href{https://github.com/rituparna-ui/fermi-os}{\faGithub}}}{C, ARMv8-A, QEMU, VirtIO over PCIe}
           \resumeItemListStart
-            \resumeItem{A minimal \textbf{aarch64} kernel/operating system for the qemu arm virt board in $C$ and assembly.}
-            \resumeItem{ A 64-bit multi-tasking kernel with FAT16 filesystem, leveraging arm's memory protection mechanisms.}
-            \resumeItem{ Memory virtualization, virtual filesystem layer, FAT16 filesystem driver, task/process functionality, UART drivers, and memory management.}
-            \resumeItem{An ELF file loader along with a fully functioning 64-bit multi-tasking kernel with a working shell.}
+            \resumeItem{A preemptive multi-tasking AArch64 kernel with \textbf{EL0/EL1} privilege separation, 3-level \textbf{MMU/page tables}, per-process \textbf{virtual address spaces}, kernel heap, physical memory manager, and ARM \textbf{exception/interrupt} handling.}
+            \resumeItem{\textbf{POSIX}-style syscall and userspace with $svc$ dispatch, \textbf{process scheduler}, file descriptors, VFS, \textbf{FAT32} and $/proc$.}
+            \resumeItem{Developed \textbf{PCIe subsystem} and \textbf{VirtIO} over PCIe drivers for block, network, and RNG devices.}
+            % \resumeItem{ A 64-bit multi-tasking kernel with FAT16 filesystem, leveraging arm's memory protection mechanisms.}
+            % \resumeItem{ Memory virtualization, virtual filesystem layer, FAT16 filesystem driver, task/process functionality, UART drivers, and memory management.}
+            \resumeItem{Implemented \textbf{GICv3} interrupt handling, ARM Generic Timer-based preemption, task sleeping/wakeup, \textbf{context switching}, and kernel fault isolation; see \underline{\href{https://github.com/rituparna-ui/fermi-os/\#fermi-os}{GitHub README}} for additional features and implementation details.}
           \resumeItemListEnd
           \vspace{-14pt}
     % \resumeProjectHeading
